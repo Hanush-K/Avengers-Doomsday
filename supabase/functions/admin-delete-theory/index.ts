@@ -101,7 +101,7 @@ Deno.serve(async (req) => {
   }
 
   const supabaseUrl = Deno.env.get('SUPABASE_URL');
-  const serviceRoleKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
+  const serviceRoleKey = Deno.env.get('SERVICE_ROLE_KEY');
   const expectedPassword = Deno.env.get('ADMIN_DELETE_PASSWORD');
 
   if (!supabaseUrl || !serviceRoleKey || !expectedPassword) {
