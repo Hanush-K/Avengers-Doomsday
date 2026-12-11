@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  /* Typography */
+  --font-display: "Cinzel", Georgia, serif;
+  --font-clock: "Barlow Condensed", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Core Brand & Surface Colors */
+  --color-obsidian: #060807;
+  --color-surface: #0c110e;
+  --color-surface-elevated: #121a15;
+  --color-border-subtle: rgba(148, 163, 184, 0.14);
+
+  /* Doomsday Emerald Palette */
+  --color-doom-300: #6ee7b7;
+  --color-doom-400: #34d399;
+  --color-doom-500: #16a34a;
+  --color-doom-600: #15803d;
+  --color-doom-900: #052e16;
+
+  /* Metallic & Cosmic Accents */
+  --color-titanium: #cbd5e1;
+  --color-gold-accent: #d4af37;
+
+  /* Text Hierarchy */
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-obsidian);
+    color: var(--color-text-primary);
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -15%, rgba(22, 163, 74, 0.16), transparent),
+      radial-gradient(circle at 85% 20%, rgba(212, 175, 55, 0.05), transparent 45%);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: 0.04em;
+  }
+}
+
+/* Custom subtle grid backdrop utility for future sections */
+.bg-tactical-grid {
+  background-size: 48px 48px;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+}
